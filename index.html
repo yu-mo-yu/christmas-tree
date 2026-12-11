@@ -160,6 +160,7 @@ body{position:fixed;inset:0;overflow:hidden;background:linear-gradient(180deg,#0
 
 /* 重置与提示 */
 #reset{position:fixed;right:12px;bottom:12px;z-index:55;color:#5f739f;font-size:11px;background:none;border:none;cursor:pointer;padding:6px;opacity:.8}
+#watermark{position:fixed;right:14px;bottom:38px;z-index:55;color:rgba(255,235,190,.75);font-size:12px;letter-spacing:1px;pointer-events:none;text-shadow:0 1px 4px rgba(0,0,0,.6);font-family:"STKaiti","KaiTi","Noto Serif SC",serif}
 #toast{position:fixed;left:50%;bottom:15vh;transform:translateX(-50%) translateY(16px);z-index:120;background:rgba(20,30,60,.85);border:1px solid rgba(255,230,160,.35);color:#ffe9c0;padding:10px 18px;border-radius:999px;font-size:14px;opacity:0;transition:.35s;pointer-events:none;backdrop-filter:blur(6px);white-space:nowrap;max-width:86vw}
 #toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
 
@@ -223,6 +224,7 @@ body{position:fixed;inset:0;overflow:hidden;background:linear-gradient(180deg,#0
 </div>
 
 <div id="checkin"><span class="dot"></span>今日打卡</div>
+<div id="watermark">✦ 制作者：Chunmaster</div>
 <button id="reset">重置</button>
 <div id="toast"></div>
 
